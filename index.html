@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="dist/theme/black.css" id="theme" />
+    <link
+      rel="stylesheet"
+      href="plugin/highlight/monokai.css"
+      id="highlight-theme"
+    />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section>
+          <h1>Q2 Earnings Report</h1>
+          <h3>Financial Performance Review</h3>
+          <p>Presented by: 22f2001290@ds.study.iitm.ac.in</p>
+          <aside class="notes">
+            Welcome everyone to the quarterly earnings review. Today, we'll be
+            walking through our Q2 performance and future outlook.
+          </aside>
+        </section>
+
+        <section data-markdown>
+          <textarea data-template>
+            ## Key Takeaways
+            Our Q2 performance showed significant growth across all key metrics.
+
+            - Revenue increased by 15% 📈
+            - Profit margins improved by 2%
+            - We launched two new flagship products
+
+            ---
+
+            ## Future Outlook
+            We are well-positioned for continued success.
+            * <span class="fragment">Focus on R&D investment</span>
+            * <span class="fragment fade-up">Expand into new markets</span>
+            * <span class="fragment grow">Strengthen customer relationships</span>
+          </textarea>
+        </section>
+
+        <section>
+          <h2>Data Analysis Snippet</h2>
+          <pre><code class="python" data-line-numbers="1,3-4,6">
+import pandas as pd
+
+# Load Q2 financial data
+df = pd.read_csv('q2_report.csv')
+
+# Calculate total revenue
+total_revenue = df['revenue'].sum()
+
+print(f"Total Q2 Revenue: ${total_revenue:,.2f}")
+          </code></pre>
+        </section>
+
+        <section>
+          <h2>Financial Valuation Model</h2>
+          <p>
+            We use a discounted cash flow (DCF) model to evaluate our long-term
+            value. The formula for Net Present Value (NPV) is as follows:
+          </p>
+          $$ NPV = \sum_{t=1}^{n} \frac{CF_t}{(1+r)^t} - C_0 $$
+          <aside class="notes">
+            This slide introduces the DCF model. We can explain that
+            $CF_t$ represents the cash flow at time t, r is the discount rate,
+            and $C_0$ is the initial investment. This model is critical for our
+            strategic planning.
+          </aside>
+        </section>
+      </div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script>
+      Reveal.initialize({
+        controls: true,
+        progress: true,
+        history: true,
+        plugins: [RevealMarkdown, RevealHighlight, RevealMath, RevealNotes],
+      });
+    </script>
+  </body>
+</html>
